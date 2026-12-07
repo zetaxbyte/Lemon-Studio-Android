@@ -1,0 +1,28 @@
+# ASIO output (Windows): asio-sys builds the ASIO SDK's host files kept in crates/os-app/asiosdk (its variable keeps
+# cpal's name); without this its build downloads the whole SDK from Steinberg.
+[env]
+CPAL_ASIO_DIR = { value = "crates/os-app/asiosdk", relative = true }
+
+# All locked Rust dependencies are included in this source bundle.
+[source.crates-io]
+replace-with = "vendored-registry"
+
+[source."git+https://github.com/micahrj/clap-sys.git?rev=25d7f53fdb6363ad63fbd80049cb7a42a97ac156"]
+git = "https://github.com/micahrj/clap-sys.git"
+rev = "25d7f53fdb6363ad63fbd80049cb7a42a97ac156"
+replace-with = "vendored-git"
+
+[source."git+https://github.com/robbert-vdh/nih-plug.git"]
+git = "https://github.com/robbert-vdh/nih-plug.git"
+replace-with = "vendored-git"
+
+[source."git+https://github.com/robbert-vdh/vst3-sys.git?branch=fix/drop-box-from-raw"]
+git = "https://github.com/robbert-vdh/vst3-sys.git"
+branch = "fix/drop-box-from-raw"
+replace-with = "vendored-git"
+
+[source.vendored-git]
+directory = "vendor/cargo-git"
+
+[source.vendored-registry]
+directory = "vendor/cargo"

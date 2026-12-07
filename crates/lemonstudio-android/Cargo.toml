@@ -1,0 +1,57 @@
+[package]
+name = "lemonstudio-android"
+description = "Native Android application for Lemon Studio"
+version = "0.0.5"
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "lemonstudio_android"
+crate-type = ["cdylib"]
+
+[target.'cfg(target_os = "android")'.dependencies]
+os-app = { path = "../os-app", default-features = false, features = [
+    "device", "export-flac", "plugin-windows", "stock-soft-clipper", "stock-fast-distortion", "stock-balance",
+    "stock-stereo-enhancer", "stock-transient-processor", "stock-chorus",
+    "stock-stereo-shaper", "stock-filter", "stock-flanger", "stock-phaser", "stock-peak-controller",
+    "stock-formula-controller", "stock-vocoder", "stock-limiter",
+    "stock-reverb", "stock-delay", "stock-pulp-filter", "stock-press",
+    "stock-parametric-eq-2", "stock-drop", "stock-trio", "stock-citrus", "stock-smith",
+    "stock-slicer", "stock-drum-sampler", "stock-soundfont",
+] }
+lemon-android-plugins = { path = "../../vendor/android-plugins" }
+os-paths.workspace = true
+os-clap = { path = "../os-clap" }
+os-hostlink.workspace = true
+os-ui = { path = "../os-ui" }
+os-plugkit = { path = "../os-plugkit" }
+winit = { version = "0.30", default-features = false, features = ["rwh_06", "android-native-activity"] }
+ndk = { version = "0.9", default-features = false, features = ["nativewindow"] }
+log = "0.4"
+jni = { version = "0.21.1", default-features = false }
+
+[package.metadata.android]
+package = "app.lemonstudio.android"
+apk_name = "lemonstudio"
+build_targets = ["aarch64-linux-android"]
+resources = "res"
+assets = "assets"
+
+[package.metadata.android.sdk]
+min_sdk_version = 26
+target_sdk_version = 35
+
+[package.metadata.android.application]
+label = "Lemon Studio"
+icon = "@drawable/ic_launcher"
+theme = "@style/LemonStudio"
+extract_native_libs = true
+
+[package.metadata.android.application.activity]
+orientation = "sensorLandscape"
+config_changes = "orientation|keyboardHidden|screenSize|screenLayout|density|uiMode"
+exported = true
+
+[[package.metadata.android.uses_feature]]
+name = "android.hardware.touchscreen"
+required = false

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "vendor": "Lemon Studio",
+  "loading": "linked",
+  "native_library": "liblemonstudio_android.so",
+  "plugins": [
+    {
+      "crate": "lemon-sampler",
+      "id": "org.lemonstudio.lemon-sampler",
+      "name": "Lemon Sampler",
+      "kind": "instrument"
+    },
+    {
+      "crate": "lemon-3x-osc",
+      "id": "org.lemonstudio.lemon-trio",
+      "name": "Lemon Trio",
+      "kind": "instrument"
+    },
+    {
+      "crate": "citrus",
+      "id": "org.lemonstudio.citrus",
+      "name": "Citrus",
+      "kind": "instrument"
+    },
+    {
+      "crate": "smith",
+      "id": "org.lemonstudio.smith",
+      "name": "Smith",
+      "kind": "instrument"
+    },
+    {
+      "crate": "lemon-slicer",
+      "id": "org.lemonstudio.lemon-slicer",
+      "name": "Lemon Slicer",
+      "kind": "instrument"
+    },
+    {
+      "crate": "lemon-drum-sampler",
+      "id": "org.lemonstudio.lemon-drum-sampler",
+      "name": "Lemon Drum Sampler",
+      "kind": "instrument"
+    },
+    {
+      "crate": "lemon-soundfont",
+      "id": "org.lemonstudio.lemon-soundfont",
+      "name": "Lemon SoundFont Player",
+      "kind": "instrument"
+    },
+    {
+      "crate": "lemon-parametric-eq-2",
+      "id": "org.lemonstudio.lemon-parametric-eq",
+      "name": "Lemon Parametric EQ",
+      "kind": "effect"
+    },
+    {
+      "crate": "pulp-filter",
+      "id": "org.lemonstudio.pulp-filter",
+      "name": "Pulp Filter",
+      "kind": "effect"
+    },
+    {
+      "crate": "press",
+      "id": "org.lemonstudio.press",
+      "name": "Press",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-limiter",
+      "id": "org.lemonstudio.lemon-limiter",
+      "name": "Lemon Limiter",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-reverb",
+      "id": "org.lemonstudio.lemon-reverb",
+      "name": "Lemon Reverb",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-delay",
+      "id": "org.lemonstudio.lemon-delay",
+      "name": "Lemon Delay",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-soft-clipper",
+      "id": "org.lemonstudio.lemon-soft-clipper",
+      "name": "Lemon Soft Clipper",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-fast-distortion",
+      "id": "org.lemonstudio.lemon-fast-distortion",
+      "name": "Lemon Fast Distortion",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-balance",
+      "id": "org.lemonstudio.lemon-balance",
+      "name": "Lemon Balance",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-stereo-enhancer",
+      "id": "org.lemonstudio.lemon-stereo-enhancer",
+      "name": "Lemon Stereo Enhancer",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-transient-processor",
+      "id": "org.lemonstudio.lemon-transient-processor",
+      "name": "Lemon Transient Processor",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-chorus",
+      "id": "org.lemonstudio.lemon-chorus",
+      "name": "Lemon Chorus",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-stereo-shaper",
+      "id": "org.lemonstudio.lemon-stereo-shaper",
+      "name": "Lemon Stereo Shaper",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-filter",
+      "id": "org.lemonstudio.lemon-filter",
+      "name": "Lemon Filter",
+      "kind": "effect"
+    },
+    {
+      "crate": "tesla",
+      "id": "org.lemonstudio.tesla",
+      "name": "Tesla",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-flanger",
+      "id": "org.lemonstudio.lemon-flanger",
+      "name": "Lemon Flanger",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-phaser",
+      "id": "org.lemonstudio.lemon-phaser",
+      "name": "Lemon Phaser",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-peak-controller",
+      "id": "org.lemonstudio.lemon-peak-controller",
+      "name": "Lemon Peak Controller",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-formula-controller",
+      "id": "org.lemonstudio.lemon-formula-controller",
+      "name": "Lemon Formula Controller",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-vocoder",
+      "id": "org.lemonstudio.lemon-vocoder",
+      "name": "Lemon Vocoder",
+      "kind": "effect"
+    },
+    {
+      "crate": "lemon-drop",
+      "id": "org.lemonstudio.lemon-drop",
+      "name": "Lemon Drop",
+      "kind": "effect"
+    }
+  ]
+}

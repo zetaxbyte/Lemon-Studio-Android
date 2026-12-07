@@ -1,0 +1,20 @@
+/target
+/dist/
+/crates/lemonstudio-android/assets/
+/target-*/
+target-dev/
+
+# Project files and audio never belong in the repo
+*.flp
+*.wav
+
+# Local notes and secrets
+.env
+CLAUDE.md
+.claude/
+
+# macOS Finder metadata
+.DS_Store
+
+# Local APK signing key (kept with private source backups, not in Git).
+/signing/

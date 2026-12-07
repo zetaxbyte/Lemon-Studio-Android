@@ -1,0 +1,10 @@
+[package]
+name = "midi-consts"
+version = "0.1.0"
+authors = ["Pieter Penninckx <pieter-codeberg-midiconsts@nckx.be>"]
+edition = "2018"
+description = "A crate with constants for handling MIDI data."
+keywords = ["midi"]
+license = "MIT OR Apache-2.0"
+repository = "https://codeberg.org/PieterPenninckx/midi-consts"
+readme = "README.md"
